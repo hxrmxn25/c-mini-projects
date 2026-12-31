@@ -73,9 +73,15 @@ int main(){
         }
 
         double elapsed = difftime(end,start);
-        double minutes = elapsed/60.0;
-        double wpm = (input_length/5.0) / minutes;
+        double elapsed =  difftime(end,start);
+        double minutes = elapsed / 60.0;
+        double wpm = 0.0;
 
+        if (elapsed > 0){
+            wpm = (input_length/5.0) / minutes;
+        }
+
+        
         int total = correct + incorrect;
         double accuracy = 0.0;
         if (total>0){
