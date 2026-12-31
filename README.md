@@ -1,7 +1,5 @@
 # c-mini-projects
 
-# Learning C Through Mini Projects
-
 This repository is a collection of 13 mini projects I built while learning the C programming language during my first semester of Computer Science Engineering.
 
 While learning C, I eventually wanted to do more than just understand concepts and solve programming questions. I wanted to actually use what I was learning and see how those concepts could come together to build something.
