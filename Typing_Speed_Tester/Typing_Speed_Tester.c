@@ -72,13 +72,14 @@ int main(){
             }
         }
 
-        double elapsed = difftime(end,start);
-        double elapsed =  difftime(end,start);
+        
+        double elapsed = difftime(end, start);
         double minutes = elapsed / 60.0;
+
         double wpm = 0.0;
 
-        if (elapsed > 0){
-            wpm = (input_length/5.0) / minutes;
+        if (elapsed > 0) {
+        wpm = (input_length / 5.0) / minutes;
         }
 
         
