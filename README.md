@@ -11,9 +11,6 @@ Most of them began with a simple idea. As I worked on them, I got to experiment 
 
 Some projects were straightforward, while others required more time and problem-solving. Either way, each one taught me something new and helped me become more comfortable with programming.
 
-Note : The implementations may not be perfect, but each project represents something I learned and worked on along the way.
-More improvements and projects may be added as I continue learning.
-
 ## Projects
 
 Here are the 13 projects included in this repository:
@@ -72,11 +69,5 @@ Run the compiled program:
 
 *Note: The execution command may differ depending on your operating system. Some projects may also require additional libraries or compiler-specific settings.*
 
-## A Note
 
-These projects are part of my learning journey with C. They were built to practise programming concepts, improve problem-solving skills, and gain hands-on experience.
-
-The implementations may not be perfect, but each project represents something I learned and worked on along the way.
-
-More improvements and projects may be added as I continue learning.
 
