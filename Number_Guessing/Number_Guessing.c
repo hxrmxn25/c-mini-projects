@@ -28,7 +28,6 @@ int main(){
    } while (guess != random);
 
    printf("\n\nThanks for playing :) \n");
-   printf("\nDeveloped by : Hxrmxnjxt. \n");
 
 
     return 0;
