@@ -11,14 +11,16 @@ int main(){
     double first,second,result;
 
     while (1){  
-    print_menu();
+    print_menu(); 
     scanf("%d",&choice);
     if (choice == 7){ 
+        break;
     }
 
     if (choice <1 || choice >7){
-        fprintf(stderr,"Invalid Menu Choice");
-        continue; 
+        // fprintf(stderr,"Invalid Menu Choice");
+        printf("\nInvalid Menu Choice!!");
+        continue;  
     }
 
     printf("\nPlease, enter the first number : ");
@@ -78,12 +80,12 @@ double modulus(int a,int b){
     if (b==0){
         fprintf(stderr,"Invalid Argument for Modulus"); 
         return NAN; 
-
     }
     else {
         return a%b;
     }
 }
+
 
 void print_menu(){
     printf("\n\n--------------------------------");
