@@ -45,11 +45,3 @@ While building these projects, I got the opportunity to work with several concep
 - String manipulation and standard library functions
 - Problem-solving, debugging and working with input/output
 
-## A Little About This Repository
-
-I don't see these projects as something extraordinary or as a showcase of advanced programming. They're simply a reflection of what I explored and built while getting started with C.
-
-The main idea behind this collection was to learn by doing, make mistakes, understand the logic and gradually become more confident in writing programs on my own.
-
-I'll keep exploring, experimenting and building new things as I continue learning and growing as a programmer.
-More to learn, more to build, and plenty of room to grow.
