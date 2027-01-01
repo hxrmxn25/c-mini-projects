@@ -23,7 +23,7 @@ int main(){
 
     generate_password(length);
 
-    printf("\n\n\tMade with C | Developed by Hxrmxn\n");
+    printf("\n\n\tThanks!!\n");
     return 0;
 }
 
