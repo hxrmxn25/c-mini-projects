@@ -5,7 +5,6 @@
 int main() {
     int user, computer;
 
-    // 1. Generate the computer's choice FIRST
     srand(time(NULL));
     computer = (rand() % 3) + 1;
     
