@@ -10,6 +10,8 @@ That's how I started working on these projects.
 Most of them began with a simple idea. As I worked on them, I got to experiment with different concepts, figure out the logic behind things, deal with errors, and understand how to turn an idea into a working program.
 
 Some projects were straightforward, while others required more time and problem-solving. Either way, each one taught me something new and helped me become more comfortable with programming.
+Note : The implementations may not be perfect, but each project represents something I learned and worked on along the way.
+More improvements and projects may be added as I continue learning.
 
 ## Projects
 
