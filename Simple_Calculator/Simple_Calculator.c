@@ -2,24 +2,23 @@
 #include <math.h>
 
 double modulus(int,int); 
-double division(double,double);  //funct prototype
+double division(double,double); 
 
-void print_menu(); //funct prototype
+void print_menu(); 
 
 int main(){
     int choice;
     double first,second,result;
 
-    while (1){  //infinte loop  : means the condition is always TRUE(1). Therefore, the loop keeps running indefinitely.
-    print_menu(); //funct call
+    while (1){  
+    print_menu();
     scanf("%d",&choice);
-    if (choice == 7){ //LOOP STOP : to avoid number scanning in case,  choice 7 entered
-        break;
+    if (choice == 7){ 
     }
 
     if (choice <1 || choice >7){
         fprintf(stderr,"Invalid Menu Choice");
-        continue;  // Come to menu again...
+        continue; 
     }
 
     printf("\nPlease, enter the first number : ");
@@ -42,7 +41,7 @@ int main(){
     result = division(first,second);
         break;
     case 5: //MODULUS
-    result = modulus(first,second);  // modulus applicable for integers only
+    result = modulus(first,second);  
         break;
     case 6: //POWER
     result = pow(first,second);
@@ -50,7 +49,7 @@ int main(){
  
     }
 
-    if (!isnan(result)){ //1. isnan(result) : isnan() is a predefined function provided by the C(math.h).It checks whether a given value is NAN or not and It returns 1 if the result is NAN ; 2. ! means NOT ; 3. Therefore, !isnan(result) is TRUE only when the result is NOT NAN.
+    if (!isnan(result)){ 
         
          printf("\n Result of operation is : %.2lf \n\n",result);
     }
@@ -75,17 +74,16 @@ double division(double a,double b){
     }
 }
 
-double modulus(int a,int b){ //NAN is a floating-point value, so we need a floating-point return type to represent it. We use double as the return type because we need to return NAN when modulus by zero is attempted, even though the actual modulus calculation uses integers.
+double modulus(int a,int b){ 
     if (b==0){
-        fprintf(stderr,"Invalid Argument for Modulus"); //stderr - Displays error messages. It helps separate error messages from normal program output.
-        return NAN; //NAN stands for Not A Number.It represents a value that is not a valid numerical result.  NAN == NAN   // FALSE ; NAN != NAN   // TRUE
+        fprintf(stderr,"Invalid Argument for Modulus"); 
+        return NAN; 
 
     }
     else {
         return a%b;
     }
 }
-
 
 void print_menu(){
     printf("\n\n--------------------------------");
