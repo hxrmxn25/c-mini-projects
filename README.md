@@ -51,7 +51,7 @@ While building these projects, I got the opportunity to practise several concept
 You can clone this repository to explore the projects and run them on your local machine.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/c-mini-projects.git
+git clone https://github.com/hxrmxn25/c-mini-projects.git
 cd c-mini-projects
 ```
 
