@@ -13,19 +13,19 @@ int main(){
     int format = input_format();
 
     while (1) {
-    fill_time(time, format); //We call fill_time() to obtain the current time and store its formatted representation in the time array.
-    fill_date(date);        //We call fill_date() to obtain the current date and store its formatted representation in the date array.
-    clear_screen();         //Clears the previous terminal display.
+    fill_time(time, format);
+    fill_date(date);         
+    clear_screen();         
     printf("\nCurrent Time :  %s",time);
     printf("\nDate :  %s",date);
-    sleep(1);               // sleep for 1 second
+    sleep(1);               
 }
     return 0;
 }
 void clear_screen(){
-    #ifdef _WIN32       //This is a preprocessor conditional. It checks whether the _WIN32 macro is defined
-    system("cls");      //The system() function executes a command through the operating system's command processor. So this command clears the terminal screen on Windows.
-    #else               //#endif marks the end of the conditional preprocessor block.
+    #ifdef _WIN32       
+    system("cls");      
+    #else               
     system ("clear");
     #endif
 }
@@ -34,7 +34,8 @@ void clear_screen(){
 void fill_date(char* buffer){  
     time_t raw_time;
     struct tm *current_time;
-     time(&raw_time);
+
+    time(&raw_time);
     current_time = localtime(&raw_time);
     strftime(buffer,100,"%A %B %d %Y",current_time);
 
@@ -43,16 +44,24 @@ void fill_date(char* buffer){
 
 int input_format(){
      int format;
-    printf("\nChoose the time format: ");
-    printf("\n1. 24 Hour format");
-    printf("\n2. 12 Hour format(default)");
-    printf("Make a choice(1/2) : ");
-    scanf("%d",&format);
-    return format;
 
+     while (1){
+        printf("\nChoose the time format: ");
+        printf("\n1. 24 Hour format");
+        printf("\n2. 12 Hour format(default)");
+        printf("Make a choice(1/2) : ");
+        scanf("%d",&format);
+
+        if (format == 1 || format == 2){
+        return format;
+        }
+
+        printf("\nInvalid Choice!! Please Try Again!\n");
+
+        }
 }
 
-void fill_time(char* buffer, int format){  //char* buffer means that buffer is a pointer to character array time
+void fill_time(char* buffer, int format){  
     time_t raw_time;
     struct tm *current_time;
    
